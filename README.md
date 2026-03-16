@@ -22,3 +22,36 @@ overhead of our method is much reduced thanks to a score-based
 training approach, leading to a reduction of 5× to 10× writing
 energy compared to the traditional training method.
 
+![framework](Figs/Fig1.png)
+
+
+
+### Hardware and Software Information
+#### Hardware
+```
+GPU: NVIDIA GeForce RTX 4090
+CPU: AMD EPYC 7542 32-Core Processor
+```
+
+
+#### Software
+```
+Python version:  3.10.16 (main, Dec 11 2024, 16:24:50) [GCC 11.2.0]
+torch version:  2.7.1+cu126
+numpy version:  1.26.4
+matplotlib version:  3.10.3
+sklearn version:  1.7.2
+CUDA is available
+CUDA version:  12.6
+```
+
+### Binary ResNet
+```
+bash run_binary_train.sh
+```
+
+### Score-based training for NBTI and HCI
+
+```
+bash run_score.sh
+```
